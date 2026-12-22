@@ -10,8 +10,8 @@
 
     let
       # Bumped automatically by .github/workflows/update-gvfs-fork.yml
-      gvfsRev = "89a2e179fb547887614bc3977bc735e986461163";
-      gvfsHash = "sha256-pfIO4lAPK2lzx2Q35wMH+5rBSQGklYON++sovfu629g=";
+      gvfsRev = "4585c3eb19b8aae301e72a451a0e43b3f8692b99";
+      gvfsHash = "sha256-5zNd5aCxmePW/YYpB7F6aqU6klYy5T2/8zGQ5cJ5vMs=";
 
       overlay =
         final: prev:
