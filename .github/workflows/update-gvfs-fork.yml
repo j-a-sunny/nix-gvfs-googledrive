@@ -40,7 +40,7 @@ jobs:
         id: latest
         run: |
           project="fluhus%2Fgvfs"
-          default_branch=$(curl -sf "https://gitlab.gnome.org/api/v4/projects/${project}" | jq -r '.default_branch')
+          default_branch="googledrive-rebase" # $(curl -sf "https://gitlab.gnome.org/api/v4/projects/${project}" | jq -r '.default_branch')
           if [ -z "$default_branch" ] || [ "$default_branch" = "null" ]; then
             echo "::error::Could not resolve default branch for fluhus/gvfs"
             exit 1
